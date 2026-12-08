@@ -19,6 +19,9 @@ An AI-native OS demo ru| HDL simulation | VHDL · GHDL · GTKWave |running on a 
 
 **🤖 LACE — Lightweight Agent for Constrained Environments**
 A coding agent framework designed around weak local LLMs. Includes a custom tool registry, SQLite-backed state tracker, loop detection, and a ModelRouter that separates reasoning from execution. Research angle: benchmarking structured agentic behavior on models that most agent frameworks assume you won't use.
+**Crop Disease Detection**
+identifying crop diseases from leaf photos for Zambian farmers. Baseline classifier trained in C++, plus an experimental potato LoRA. [View project](https://github.com/EXPEC2O/crop-disease-detection)
+
 
 ---
 <div align="center">
