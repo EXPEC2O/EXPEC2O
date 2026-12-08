@@ -13,7 +13,7 @@
 ## What I'm working on
 
 **⚡ FusionOS + FusionChip A1**
-An AI-native OS demo ru| HDL simulation | VHDL · GHDL · GTKWave |nning on a simulated heterogeneous System-in-Package — 6 compute domains (CPU, GPU, TPU, NPU, LPU, DPU) where AI inference is a first-class kernel primitive, not an application layer. Prototyped on real hardware: Dell Latitude 7490 running Ollama, Arduino Uno handling domain control via serial, with a live LCD domain display.
+An AI-native OS demo ru| HDL simulation | VHDL · GHDL · GTKWave |running on a simulated heterogeneous System-in-Package — 6 compute domains (CPU, GPU, TPU, NPU, LPU, DPU) where AI inference is a first-class kernel primitive, not an application layer. Prototyped on real hardware: Dell Latitude 7490 running Ollama, Arduino Uno handling domain control via serial, with a live LCD domain display.
 
 > Think Apple Silicon's hardware-OS co-design, rebuilt ground-up for offline AI on constrained hardware.
 
